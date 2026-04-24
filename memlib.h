@@ -1,0 +1,20 @@
+
+
+#ifndef MEMLIB_H
+#define MEMLIB_H
+
+#include <stddef.h>
+#include <errno.h>
+
+#define MAX_HEAP (1 << 20)  /* 1MB heap size */
+
+/* function prototypes */
+void mem_init(void);
+void *mem_sbrk(int incr);
+void *mem_heap_lo(void);
+void *mem_heap_hi(void);
+size_t mem_heapsize(void);
+size_t mem_pagesize(void);
+
+#endif /* MEMLIB_H */
+
